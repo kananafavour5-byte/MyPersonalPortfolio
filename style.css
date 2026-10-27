@@ -2423,3 +2423,5 @@ body:not([data-view="home"]) .header-contact {background:#572039;color:#fff3f5;b
  .inner-view.projects-view .project-panel {min-height:0;padding:38px 0 52px}
  .inner-view.projects-view .project-panel + .project-panel {padding-top:52px}
 }
+
+.tootey-feature{margin-bottom:65px}.tootey-cover{background:#f0e3f7;color:#492081;min-height:420px;padding:45px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;border-radius:8px}.tootey-cover img{width:100px;height:100px;object-fit:contain;margin-bottom:20px}.tootey-cover>span{font-family:'Instrument Serif',serif;font-size:clamp(32px,3.5vw,52px);line-height:1.1}.tootey-cover small{font-size:12px;margin-top:30px}.tootey-cover em{color:#8535b6}@media(max-width:700px){.tootey-cover{min-height:330px;padding:30px}}
