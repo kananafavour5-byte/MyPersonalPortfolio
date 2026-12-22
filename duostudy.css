@@ -1,11 +1,11 @@
 /* DuoStudy case study: palette and phone screenshots on top of case-study.css */
 em,.chapter>.label{color:#2f63b8}a:focus-visible{outline-color:#2f63b8}.status{color:#1d4688;border-color:#bccde8}
 .hero-art{background:#0b2449;justify-content:center;align-items:flex-start;gap:4%;padding:50px 6% 0;height:560px}
-.hero-art img{width:min(27%,260px);height:auto;border-radius:24px;border:1px solid #3c5f96;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.hero-art img{width:min(27%,260px);height:auto;filter:drop-shadow(0 0 1px #6f9ade)}
 .hero-art img:first-child,.hero-art img:last-child{margin-top:50px}
 .metadata dt{color:#466087}.inline-link{text-decoration:underline;text-underline-offset:3px}
 aside a[aria-current]{color:#0b2449;border-left-color:#2f63b8;background:#e8f0fc}
 blockquote,.comparison>div:first-child{background:#e8f0fc;color:#0b2449}blockquote{border-left-color:#2f63b8}
-.screens{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:30px 0}.screens figure{margin:0}.screens img{min-width:0;border-radius:16px}
+.screens{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:30px 0}.screens figure{margin:0}.screens figure img{min-width:0;border:0;border-radius:0}
 footer em{color:#a9cbf7}.cta{background:#e8f0fc;color:#0b2449}
-@media(max-width:700px){.hero-art{min-height:0;height:240px;padding:25px 5% 0;gap:3%}.hero-art img{width:31%;border-radius:12px}.hero-art img:first-child,.hero-art img:last-child{margin-top:25px}.screens{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.hero-art{min-height:0;height:240px;padding:25px 5% 0;gap:3%}.hero-art img{width:31%}.hero-art img:first-child,.hero-art img:last-child{margin-top:25px}.screens{grid-template-columns:1fr 1fr}}
